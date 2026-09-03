@@ -8,7 +8,7 @@
 | handler | the name of the handler | string | - | yes |
 | memory_size | the amount of memory to use | string | `128` | no |
 | name | the name of the lambda function | string | - | yes |
-| package_bucket | the bucket to write the lambda package too | string | - | yes |
+| package_bucket | the bucket to write the lambda package to | string | - | yes |
 | package_location | the s3 key where the lambda package is | string | - | yes |
 | reserved_concurrent_executions | The number of concurrent lambda functions that can run (NOT CURRENTLY RESPECTED!) | string | `` | no |
 | role | the lambda role to run as | string | - | yes |

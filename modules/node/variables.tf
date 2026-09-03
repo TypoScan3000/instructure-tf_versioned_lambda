@@ -3,7 +3,7 @@ variable "name" {
 }
 
 variable "package_bucket" {
-  description = "the bucket to write the lambda package too"
+  description = "the bucket to write the lambda package to"
 }
 
 variable "handler" {

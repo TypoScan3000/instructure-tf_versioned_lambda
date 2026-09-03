@@ -12,7 +12,7 @@
 | lambda_dir | the absolute path to the lambda directory you want to upload (must have a package.json) | string | - | yes |
 | memory_size | the amount of memory to use | string | `128` | no |
 | name | the name of the lambda function | string | - | yes |
-| package_bucket | the bucket to write the lambda package too | string | - | yes |
+| package_bucket | the bucket to write the lambda package to | string | - | yes |
 | package_prefix | the prefix to use in the s3 bucket for writing lambda packages | string | `lambda_packages` | no |
 | reserved_concurrent_executions | The number of concurrent lambda functions that can run | string | `` | no |
 | role | the lambda role to run as | string | - | yes |

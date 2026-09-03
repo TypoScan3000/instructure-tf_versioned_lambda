@@ -5,7 +5,7 @@
 |------|-------------|:----:|:-----:|:-----:|
 | build_script | allow for passing a custom build script, which overrides default build_docker.sh | string | `` | no |
 | config | a json string that will get written as 'config.json' into the package | string | `` | no |
-| config_dest | the location to write the conig file, generally the root of the resoures dir | string | `src/main/resources/config.json` | no |
+| config_dest | the location to write the config file, generally the root of the resources dir | string | `src/main/resources/config.json` | no |
 | config_string | DEPRECATED, renamed 'config' | string | `` | no |
 | description | the description to the lambda function | string | `a lambda function` | no |
 | env_vars | environment variables to add to the function | map | `<map>` | no |
@@ -14,7 +14,7 @@
 | memory_size | the amount of memory to use | string | `512` | no |
 | name | the name of the lambda function | string | - | yes |
 | output_jar_path | the path of the jar written by sbt to upload | string | - | yes |
-| package_bucket | the bucket to write the lambda package too | string | - | yes |
+| package_bucket | the bucket to write the lambda package to | string | - | yes |
 | package_prefix | the prefix to use in the s3 bucket for writing lambda packages | string | `lambda_packages` | no |
 | reserved_concurrent_executions | The number of concurrent lambda functions that can run | string | `` | no |
 | role | the lambda role to run as | string | - | yes |

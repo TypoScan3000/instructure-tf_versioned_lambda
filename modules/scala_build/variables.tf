@@ -13,7 +13,7 @@ variable "config" {
 }
 
 variable "config_dest" {
-  description = "the location to write the conig file, generally the root of the resoures dir"
+  description = "the location to write the config file, generally the root of the resources dir"
   default     = "src/main/resources/config.json"
 }
 
@@ -26,7 +26,7 @@ variable "output_jar_path" {
 }
 
 variable "package_bucket" {
-  description = "the bucket to write the lambda package too"
+  description = "the bucket to write the lambda package to"
 }
 
 variable "package_prefix" {
